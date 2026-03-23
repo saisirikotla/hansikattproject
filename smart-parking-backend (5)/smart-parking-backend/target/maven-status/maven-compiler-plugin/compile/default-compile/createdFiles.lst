@@ -1,0 +1,11 @@
+com\smartparking\model\User.class
+com\smartparking\model\User$Role.class
+com\smartparking\model\ParkingSlot.class
+com\smartparking\model\Vehicle.class
+com\smartparking\model\Booking$BookingStatus.class
+com\smartparking\model\ParkingSlot$SlotType.class
+com\smartparking\repository\VehicleRepository.class
+com\smartparking\security\JwtUtils.class
+com\smartparking\repository\UserRepository.class
+com\smartparking\model\ParkingSlot$SlotStatus.class
+com\smartparking\model\Booking.class
